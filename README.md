@@ -1,54 +1,30 @@
-# Khadijat Muhammad · QA Engineer Portfolio
+# Khadijat Muhammad
 
-A production-ready portfolio for **Khadijat Muhammad**, QA Engineer — built with Next.js 16, Tailwind CSS, and shadcn/ui components.
+**Quality assurance engineering portfolio** · Cypress automation, API testing and continuous integration.
 
-## ✨ Features
+![Khadijat Muhammad’s portfolio, with a Cypress terminal next to the opening statement](preview.jpg)
 
-- **Animated Hero** — dual canvas (particles + matrix), word-stagger headline, live Cypress terminal, floating stat chips, tool icon stagger
-- **About** — 2-column layout with countup stats on scroll
-- **Skills** — 6-category grid with 5-dot proficiency indicators
-- **Experience** — centred SVG timeline that draws as you scroll, alternating L/R card slide-in
-- **Projects** — featured card with animated CI/CD pipeline, project grid with sliding top-border hover
-- **Certifications** — 3-column grid, holographic shimmer on hover (600ms)
-- **Contact** — typewriter terminal, two-column form + info, copy-to-clipboard email
-- **Footer** — glowing cyan passing-test line
+## Follow the test story
 
-## 🛠️ Tech Stack
+Start at the [hero](components/Hero.tsx) for an animated Cypress walkthrough, then open [Projects](components/Projects.tsx) to see the featured pipeline. The terminal illustrates the workflow. It does not display a live CI run.
 
-- [Next.js 16](https://nextjs.org/) (App Router)
-- [TypeScript](https://www.typescriptlang.org/)
-- [Tailwind CSS v3](https://tailwindcss.com/)
-- [shadcn/ui](https://ui.shadcn.com/) components (Button, Card, Input, Textarea, Badge)
-- [Lucide React](https://lucide.dev/) icons
+The [Next.js page](app/page.tsx) composes the sections in reading order. Each section lives under [components](components/), with typography and global styles in [app](app/).
 
-## 🚀 Getting Started
+## Run locally
 
-```bash
-npm install
-npm run dev
+Use Node.js 22 and npm. The first run downloads Google Fonts.
+
+```sh
+npm ci
+npm run dev -- --webpack
 ```
 
-Open [http://localhost:3000](http://localhost:3000)
+Open [localhost:3000](http://localhost:3000). For a production check, run `npm run build` followed by `npm start`.
 
-## 📦 Build
+## Before publishing
 
-```bash
-npm run build
-npm start
-```
+Verify the résumé, project destinations, credential links and contact details against the owner's current information. Check keyboard navigation, mobile overflow and reduced motion. When changing content, start with [About](components/About.tsx), [Certifications](components/Certifications.tsx) and [Contact](components/Contact.tsx).
 
-## 🌍 Deploy
+---
 
-This project is deployed on [Vercel](https://vercel.com). Push to `main` to trigger an automatic deployment.
-
-## 📋 Content Checklist
-
-Before going live, update the following in the codebase:
-
-- [ ] **GitHub username** — `khadijatmuh` in `components/Hero.tsx`, `Projects.tsx`, `Contact.tsx`, `Footer.tsx`
-- [ ] **LinkedIn URL** — `linkedin.com/in/khadijat-muhammad` in `Contact.tsx`, `Footer.tsx`
-- [ ] **Email** — `khadijatmuh@gmail.com` in `Contact.tsx`, `Footer.tsx`
-- [ ] **Resume PDF** — place `resume.pdf` in the `public/` folder
-- [ ] **GitHub repo links** — update project `href` values in `Projects.tsx`
-- [ ] **Cert verification links** — update `verify` URLs in `Certifications.tsx`
-- [ ] **Stats numbers** — update actuals in `About.tsx` (STATS array) and Hero stat chips
+[**Explore MohBuilds**](https://github.com/MohBuilds) · [Muhammad Yekini](https://myekini.vercel.app/)
